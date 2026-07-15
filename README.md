@@ -61,7 +61,9 @@ feeds, on-chain settlement.
 **Building a Polymarket / predict.fun bot, a depth/odds monitor, or an arb/MM
 system?** Tell me your target markets and I'll show you the real fee/depth/edge
 math on the first call — with a live screen-share of an existing bot placing
-on-chain orders. Contact: _[your email / Upwork link]_
+on-chain orders.
+
+**Contact:** open a [GitHub issue](https://github.com/predictquant/pmkit/issues) on this repo, or hire me on Upwork — profile link added shortly.
 
 ## License
 
