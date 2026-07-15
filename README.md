@@ -63,7 +63,7 @@ system?** Tell me your target markets and I'll show you the real fee/depth/edge
 math on the first call — with a live screen-share of an existing bot placing
 on-chain orders.
 
-**Contact:** open a [GitHub issue](https://github.com/predictquant/pmkit/issues) on this repo, or hire me on Upwork — profile link added shortly.
+**Contact:** open a [GitHub issue](https://github.com/predictquant/pmkit/issues) on this repo, or [hire me on Upwork](https://www.upwork.com/freelancers/~0196dc3c731a5b2ab1).
 
 ## License
 
